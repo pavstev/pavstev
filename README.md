@@ -1,9 +1,9 @@
 <!-- Generated from pavstev/website (src/profile). Do not edit here. -->
 # Stevan Pavlović
 
-**Software Engineer · Tech Lead**
+**Senior Full-Stack Engineer (Node.js, TypeScript, React)**
 
-Hi, I’m Stevan. I have been a software engineer for more than eleven years, across many stacks and teams. Since 2024 I have worked as an AI-powered engineer, and I ship faster than ever. My work runs in fintech, betting, healthtech and fleet logistics.
+Hi, I’m Stevan. I am a senior full-stack engineer with eleven years of work, from the database to the UI. I use Node.js and NestJS on the server and React and Next.js in the browser. I am the co-founder and CTO of Safety Real Time. My work runs in fintech, betting, healthtech and fleet logistics.
 
 [Website](https://stevanpavlovic.com) · [LinkedIn](https://www.linkedin.com/in/stevanpavlovic/) · [Résumé (PDF)](https://stevanpavlovic.com/resume.pdf)
 
