@@ -3,7 +3,7 @@
 
 **Senior Full-Stack Engineer (Node.js, TypeScript, React)**
 
-Hi, I’m Stevan. I am a senior full-stack engineer with eleven years of work, from the database to the UI. I use Node.js and NestJS on the server and React and Next.js in the browser. I am the co-founder and CTO of Safety Real Time. My work runs in fintech, betting, healthtech and fleet logistics.
+Hi, I’m Stevan. I’m a senior full-stack engineer with eleven years of work, from the database to the UI. I use Node.js and NestJS on the server and React and Next.js in the browser. I’m the co-founder and CTO of Safety Real Time. I’ve built products in fintech, betting, healthtech and fleet logistics.
 
 [Website](https://stevanpavlovic.com) · [LinkedIn](https://www.linkedin.com/in/stevanpavlovic/) · [Résumé (PDF)](https://stevanpavlovic.com/resume.pdf)
 
