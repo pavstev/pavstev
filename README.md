@@ -20,6 +20,6 @@ Hi, I’m Stevan. I’m a senior full-stack engineer with eleven years of work, 
 | **[website](https://github.com/pavstev/website)** | TypeScript · CSS · Astro | Personal site: a contact card over a painted WebGL sky with the real sun, moon and weather. Astro 7, React 19, Tailwind 4, Cloudflare. |
 | **[atelier](https://github.com/pavstev/atelier)** | TypeScript · Rust | Study a photo like a painter. Values, shapes, edges and a grid over your own photo, drawn by a Rust core in your browser. Photos never leave the device. |
 | **[harness](https://github.com/pavstev/harness)** | Rust · Shell | My AI coding harness: skills, agents, rules, guard hooks and a status line for Claude Code, Cursor and Opencode. |
-| **[product-finder](https://github.com/pavstev/product-finder)** | TypeScript | BASF Product Finder take-home |
 | **[dotfiles](https://github.com/pavstev/dotfiles)** | Rust · Shell | AI-ready dotfiles for macOS, Linux and Windows. One command sets up Claude Code, Cursor and Opencode with shared skills, agents, rules and guard hooks, plus a fast zsh terminal. |
+| **[product-finder](https://github.com/pavstev/product-finder)** | TypeScript | BASF Product Finder take-home |
 | **[cronfluent](https://github.com/pavstev/cronfluent)** | HTML · TypeScript | Visual builder for 5-field cron expressions. Edit the pattern or paste a string; the URL hash is the source of truth. |
